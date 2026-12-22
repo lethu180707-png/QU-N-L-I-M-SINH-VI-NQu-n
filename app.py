@@ -70,4 +70,4 @@ st.pyplot(fig)
 
 # 7. Thông tin người tạo ở cuối trang (cỡ chữ nhỏ)
 st.divider()
-st.caption("Người thực hiện: Lê Thị Anh Thư | MSSV: [Điền MSSV của bạn vào đây]")
+st.caption("Người thực hiện: Lê Thị Anh Thư | MSSV: [051308010917]")
